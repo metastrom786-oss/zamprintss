@@ -24,16 +24,14 @@ export default function Header() {
 
       {/* Logo and Search */}
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-6 py-5">
-
-        <Image
-          src="/images/zamprint-logo.png"
-          alt="ZamPrint Logo"
-          width={190}
-          height={65}
-          priority
-          className="h-auto w-[170px] object-contain"
-        />
-
+<Image
+  src="/Images/zamprint-logo.png"
+  alt="ZamPrint Logo"
+  width={190}
+  height={65}
+  priority
+  className="h-auto w-[170px] object-contain"
+/>
         {/* Dark Search Bar */}
         <div className="flex w-56 items-center overflow-hidden rounded-lg border-2 border-[#0875E8] bg-[#071B3A]">
           <input
