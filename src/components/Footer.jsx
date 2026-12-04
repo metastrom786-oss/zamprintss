@@ -104,7 +104,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <Image
-              src="/images/zamprint-logo.png"
+              src="/Images/zamprint-logo.png"
               alt="ZamPrint Logo"
               width={190}
               height={65}
