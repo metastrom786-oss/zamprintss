@@ -5,9 +5,9 @@ import Header from "@/components/Header";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import onecolor from "@/assets/images/voucher/gatepass3.jpg";
-import twocolor from "@/assets/images/voucher/two color 1+1.jpg"
-import onetwocolor from "@/assets/images/voucher/gatepass 3.jpg"
-import twoonecolor from "@/assets/images/voucher/two color 1+2.jpg"
+import twocolor from "@/assets/images/voucher/twocolor1+1.jpg"
+import onetwocolor from "@/assets/images/voucher/gatepass4.jpg"
+import twoonecolor from "@/assets/images/voucher/twocolor1+2.jpg"
 
 const gatePassTypes = [
   {
