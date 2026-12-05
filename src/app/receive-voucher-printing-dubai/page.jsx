@@ -3,7 +3,7 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import onecolor from "@/assets/images/voucher/one color 1+1.jpg";
+import onecolor from "@/assets/images/voucher/onecolor1+1.jpg";
 import twocolor from "@/assets/images/voucher/two color 1+1.jpg"
 import onetwocolor from "@/assets/images/voucher/one color 1+2.jpg"
 import twoonecolor from "@/assets/images/voucher/two color 1+2.jpg"
