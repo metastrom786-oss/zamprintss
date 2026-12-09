@@ -1,10 +1,11 @@
 
+import Image from "next/image";
 import Link from "next/link";
 import businessCardsImage from "@/assets/images/busniss card/business-card-hero.jpg";
 import flyersImage from "@/assets/images/flayrs/DL-Flyer_printing.jpg";
 import brochuresImage from "@/assets/images/flayrs/1-14.jpg";
 import letterheadsImage from "@/assets/images/latterhead/5-18.jpg";
-import voucherImage from "@/assets/images/voucher/one color 1+1.jpg";
+import voucherImage from "@/assets/images/voucher/onecolor-1-1.jpg";
 import flagsImage from "@/assets/images/flag/3-9.jpg";
 import sailFlagImage from "@/assets/images/sail flag/Sail-flag-black.jpeg";
 import tearflag from "@/assets/images/eye drop/4-8.jpg";
@@ -244,15 +245,17 @@ export default function Products() {
                   className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-2 hover:border-[#0875E8] hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0875E8]"
                 >
                 {/* Product Image */}
-<div className="overflow-hidden bg-slate-100">
+<div className="relative h-40 w-full overflow-hidden bg-slate-100 sm:h-56">
   {product.image ? (
-    <img
-      src={product.image.src || product.image}
+    <Image
+      src={product.image}
       alt={product.name}
-      className="h-40 w-full object-cover transition duration-500 group-hover:scale-110 sm:h-56"
+      fill
+      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 25vw"
+      className="object-cover transition duration-500 group-hover:scale-110"
     />
   ) : (
-    <div className="h-40 w-full bg-slate-200 sm:h-56 flex items-center justify-center">
+    <div className="flex h-full w-full items-center justify-center bg-slate-200">
       <span className="text-slate-500">Image Coming Soon</span>
     </div>
   )}
