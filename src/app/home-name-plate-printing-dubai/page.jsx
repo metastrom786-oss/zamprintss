@@ -2,31 +2,35 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import acrylicNamePlate from "@/assets/images/wall name/Wall Name2.webp";
+import metalNamePlate from "@/assets/images/wall name/Wall-Name-Plate.webp";
+import acrylicSteelNamePlate from "@/assets/images/wall name/Wall Name5.webp";
+import customNamePlate from "@/assets/images/wall name/Wall Name1.webp";
 
 const homeNamePlateTypes = [
   {
     title: "Acrylic Home Name Plates",
     description:
       "Elegant acrylic home name plates with modern finishes, perfect for adding a stylish identity to your home entrance.",
-    image: "/images/home-nameplate-acrylic.jpg",
+    image: acrylicNamePlate,
   },
   {
     title: "Metal Home Name Plates",
     description:
       "Durable metal name plates with a premium appearance, suitable for apartments, villas and residential entrances.",
-    image: "/images/home-nameplate-metal.jpg",
+    image: metalNamePlate,
   },
   {
       title: "Acrylic + Stainless Steel Home Name Plates",
   description:
     "Acrylic and stainless steel home name plates in Dubai with a stylish and elegant finish.",
-  image: "/images/home-nameplate-acrylic-stainless-steel.jpg",
+  image: acrylicSteelNamePlate,
   },
   {
     title: "Custom Home Name Plates",
     description:
       "Personalized home name plates designed with your preferred names, fonts, colors, materials and finishes.",
-    image: "/images/home-nameplate-custom.jpg",
+    image: customNamePlate,
   },
 ];
 
