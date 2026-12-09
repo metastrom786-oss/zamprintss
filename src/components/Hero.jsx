@@ -2,6 +2,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import HeroImage1 from "@/assets/images/hero-printing-1.jpg";
 import HeroImage2 from "@/assets/images/hero-printing-2.jpg";
@@ -47,10 +48,13 @@ export default function Hero() {
     <section className="relative flex min-h-[600px] items-center overflow-hidden bg-[#071B3A]">
 
      {/* Background Images */}
-<img
-  src={activeSlide === 0 ? HeroImage1.src : HeroImage2.src}
+<Image
+  src={activeSlide === 0 ? HeroImage1 : HeroImage2}
   alt="ZamPrint Printing Services"
-  className="absolute inset-0 h-full w-full object-cover"
+  fill
+  priority
+  sizes="100vw"
+  className="object-cover"
 />
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/10" />
