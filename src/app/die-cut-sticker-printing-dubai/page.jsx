@@ -7,6 +7,40 @@ import logo  from "@/assets/images/dei cut/logo.jpg";
 import promotional from "@/assets/images/dei cut/7-12.jpg"
 import diecut from "@/assets/images/dei cut/8-13.jpg"
 import custom from "@/assets/images/dei cut/3-1.webp"
+
+export const metadata = {
+  title: "Die Cut Sticker Printing in Dubai | ZamPrint",
+  description: "Get custom die cut sticker printing in Dubai from ZamPrint. Create uniquely shaped stickers for logos, product packaging, branding and promotions.",
+  keywords: [
+    "die cut sticker printing Dubai",
+    "custom die cut stickers Dubai",
+    "die cut logo stickers Dubai",
+    "custom shaped stickers Dubai",
+    "die cut vinyl stickers Dubai",
+    "die cut sticker printing services Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/die-cut-sticker-printing-dubai",
+  },
+  openGraph: {
+    title: "Die Cut Sticker Printing in Dubai | ZamPrint",
+    description: "Get custom die cut sticker printing in Dubai from ZamPrint. Create uniquely shaped stickers for logos, product packaging, branding and promotions.",
+    url: "https://zamprint.net/die-cut-sticker-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Die Cut Sticker Printing in Dubai | ZamPrint",
+    description: "Get custom die cut sticker printing in Dubai from ZamPrint. Create uniquely shaped stickers for logos, product packaging, branding and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const stickerTypes = [
   {
     title: "Custom Die Cut Stickers",
