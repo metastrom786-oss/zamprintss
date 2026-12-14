@@ -9,6 +9,38 @@ import twocolor from "@/assets/images/voucher/twocolor-1-1.jpg"
 import onetwocolor from "@/assets/images/voucher/gatepass4.jpg"
 import twoonecolor from "@/assets/images/voucher/twocolor-1-2.jpg"
 
+export const metadata = {
+  title: "Gate Pass Voucher Printing in Dubai | ZamPrint",
+  description: "Order gate pass voucher printing in Dubai from ZamPrint. Choose one color and two color gate pass vouchers for security, offices and warehouses.",
+  keywords: [
+    "gate pass voucher printing Dubai",
+    "gate pass printing Dubai",
+    "custom gate pass Dubai",
+    "voucher printing Dubai",
+    "gate pass book printing Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/gate-pass-voucher-printing-dubai",
+  },
+  openGraph: {
+    title: "Gate Pass Voucher Printing in Dubai | ZamPrint",
+    description: "Order gate pass voucher printing in Dubai from ZamPrint. Choose one color and two color gate pass vouchers for security, offices and warehouses.",
+    url: "https://zamprint.net/gate-pass-voucher-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gate Pass Voucher Printing in Dubai | ZamPrint",
+    description: "Order gate pass voucher printing in Dubai from ZamPrint. Choose one color and two color gate pass vouchers for security, offices and warehouses.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const gatePassTypes = [
   {
       title: "One Color Printing 1+1",
