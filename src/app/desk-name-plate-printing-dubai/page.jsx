@@ -8,6 +8,38 @@ import sliding from "@/assets/images/desk name/V-4.png"
 import metal from "@/assets/images/desk name/Resize-10-1.jpg"
 import custom from "@/assets/images/desk name/Resize-4-5.jpg"
 
+export const metadata = {
+  title: "Desk Name Plate Printing in Dubai | ZamPrint",
+  description: "Get desk name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom desk name plates for offices, desks and professional spaces.",
+  keywords: [
+    "desk name plate printing Dubai",
+    "acrylic desk name plates Dubai",
+    "metal desk name plates Dubai",
+    "custom desk name plates Dubai",
+    "office desk name plates Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/desk-name-plate-printing-dubai",
+  },
+  openGraph: {
+    title: "Desk Name Plate Printing in Dubai | ZamPrint",
+    description: "Get desk name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom desk name plates for offices, desks and professional spaces.",
+    url: "https://zamprint.net/desk-name-plate-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Desk Name Plate Printing in Dubai | ZamPrint",
+    description: "Get desk name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom desk name plates for offices, desks and professional spaces.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const deskNamePlateTypes = [
   {
     title: "Acrylic Desk Name Plates",
