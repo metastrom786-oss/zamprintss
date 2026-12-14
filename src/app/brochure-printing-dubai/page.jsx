@@ -8,6 +8,39 @@ import trifold from "@/assets/images/flayrs/2-13.jpg";
 import custom from "@/assets/images/flayrs/1-14.jpg";
 import corporate from "@/assets/images/flayrs/corporate.jpg";
 
+export const metadata = {
+  title: "Brochure Printing in Dubai | Custom Brochures - ZamPrint",
+  description: "Get professional brochure printing in Dubai from ZamPrint. Choose custom brochures for business marketing, product promotion, company profiles and events.",
+  keywords: [
+    "brochure printing Dubai",
+    "custom brochure printing Dubai",
+    "brochure printing services Dubai",
+    "Bi-Fold Brochures printing Dubai",
+    "business brochure printing Dubai",
+    "promotional brochure printing Dubai",
+    "Tri-Fold Brochures printing Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/brochure-printing-dubai",
+  },
+  openGraph: {
+    title: "Brochure Printing in Dubai | Custom Brochures - ZamPrint",
+    description: "Get professional brochure printing in Dubai from ZamPrint. Choose custom brochures for business marketing, product promotion, company profiles and events.",
+    url: "https://zamprint.net/brochure-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Brochure Printing in Dubai | Custom Brochures - ZamPrint",
+    description: "Get professional brochure printing in Dubai from ZamPrint. Choose custom brochures for business marketing, product promotion, company profiles and events.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const brochureTypes = [
   {
