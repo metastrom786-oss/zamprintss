@@ -7,6 +7,39 @@ import small from "@/assets/images/eye drop/normal.jpg";
 import medium from "@/assets/images/eye drop/medum.jpg";
 import large from "@/assets/images/eye drop/large.jpg";
 import custom from "@/assets/images/eye drop/4-8.jpg";
+
+export const metadata = {
+  title: "Tear Drop Flag Printing in Dubai | ZamPrint",
+  description: "Order tear drop flag printing in Dubai from ZamPrint. Choose small, medium, large and custom tear drop flags for events and promotions.",
+  keywords: [
+    "tear drop flag printing Dubai",
+    "custom tear drop flags Dubai",
+    "teardrop flags Dubai",
+    "promotional flags Dubai",
+    "tear drop flags Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/tear-drop-flag-printing-dubai",
+  },
+  openGraph: {
+    title: "Tear Drop Flag Printing in Dubai | ZamPrint",
+    description: "Order tear drop flag printing in Dubai from ZamPrint. Choose small, medium, large and custom tear drop flags for events and promotions.",
+    url: "https://zamprint.net/tear-drop-flag-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Tear Drop Flag Printing in Dubai | ZamPrint",
+    description: "Order tear drop flag printing in Dubai from ZamPrint. Choose small, medium, large and custom tear drop flags for events and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const tearDropFlagTypes = [
   {
     title: "Small Tear Drop Flags",
