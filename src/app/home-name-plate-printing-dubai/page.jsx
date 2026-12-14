@@ -7,6 +7,38 @@ import metalNamePlate from "@/assets/images/wall name/Wall-Name-Plate.webp";
 import acrylicSteelNamePlate from "@/assets/images/wall name/Wall Name5.webp";
 import customNamePlate from "@/assets/images/wall name/Wall Name1.webp";
 
+export const metadata = {
+  title: "Home Name Plate Printing in Dubai | ZamPrint",
+  description: "Get home name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom home name plates for villas, houses and apartments.",
+  keywords: [
+    "home name plate printing Dubai",
+    "acrylic home name plates Dubai",
+    "metal home name plates Dubai",
+    "custom home name plates Dubai",
+    "house name plates Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/home-name-plate-printing-dubai",
+  },
+  openGraph: {
+    title: "Home Name Plate Printing in Dubai | ZamPrint",
+    description: "Get home name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom home name plates for villas, houses and apartments.",
+    url: "https://zamprint.net/home-name-plate-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Home Name Plate Printing in Dubai | ZamPrint",
+    description: "Get home name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom home name plates for villas, houses and apartments.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const homeNamePlateTypes = [
   {
     title: "Acrylic Home Name Plates",
