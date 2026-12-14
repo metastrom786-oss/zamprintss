@@ -7,6 +7,40 @@ import transparent from "@/assets/images/vinyl sticker/1-12.jpg";
 import outdoor from "@/assets/images/vinyl sticker/outdoor.jpg"
 import printed from "@/assets/images/vinyl sticker/Printed.jpg"
 import custom from "@/assets/images/vinyl sticker/5-11.jpg"
+
+export const metadata = {
+  title: "Vinyl Sticker Printing in Dubai | ZamPrint",
+  description: "Order professional vinyl sticker printing in Dubai from ZamPrint. Get custom vinyl stickers for business branding, shop displays and promotions.",
+  keywords: [
+    "vinyl sticker printing Dubai",
+    "custom vinyl stickers Dubai",
+    "vinyl printing services Dubai",
+    "waterproof vinyl stickers Dubai",
+    "vinyl labels Dubai",
+    "outdoor vinyl stickers Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/vinyl-sticker-printing-dubai",
+  },
+  openGraph: {
+    title: "Vinyl Sticker Printing in Dubai | ZamPrint",
+    description: "Order professional vinyl sticker printing in Dubai from ZamPrint. Get custom vinyl stickers for business branding, shop displays and promotions.",
+    url: "https://zamprint.net/vinyl-sticker-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vinyl Sticker Printing in Dubai | ZamPrint",
+    description: "Order professional vinyl sticker printing in Dubai from ZamPrint. Get custom vinyl stickers for business branding, shop displays and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const stickerTypes = [
   {
     title: "Custom Vinyl Stickers",
