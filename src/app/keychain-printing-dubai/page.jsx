@@ -8,6 +8,39 @@ import metal from "@/assets/images/keychan/9.webp"
 import plastic from "@/assets/images/keychan/plastic.jpg"
 import custom from "@/assets/images/keychan/13.jpg"
 
+export const metadata = {
+  title: "Keychain Printing in Dubai | Custom Keychains - ZamPrint",
+  description: "Get custom keychain printing in Dubai from ZamPrint. Choose acrylic, metal and plastic logo keychains for branding, gifts and promotions.",
+  keywords: [
+    "keychain printing Dubai",
+    "custom keychains Dubai",
+    "acrylic keychains Dubai",
+    "logo keychains Dubai",
+    "promotional keychains Dubai",
+    "keychain printing services Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/keychain-printing-dubai",
+  },
+  openGraph: {
+    title: "Keychain Printing in Dubai | Custom Keychains - ZamPrint",
+    description: "Get custom keychain printing in Dubai from ZamPrint. Choose acrylic, metal and plastic logo keychains for branding, gifts and promotions.",
+    url: "https://zamprint.net/keychain-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Keychain Printing in Dubai | Custom Keychains - ZamPrint",
+    description: "Get custom keychain printing in Dubai from ZamPrint. Choose acrylic, metal and plastic logo keychains for branding, gifts and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const keychainTypes = [
   {
     title: "Acrylic Keychains",
