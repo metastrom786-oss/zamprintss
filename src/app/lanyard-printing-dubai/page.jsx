@@ -7,6 +7,40 @@ import id from "@/assets/images/lanyard/id.jpg";
 import ready from "@/assets/images/lanyard/ready.jpg"
 import event from "@/assets/images/lanyard/event.jpg"
 import custom from "@/assets/images/lanyard/custom.webp"
+
+export const metadata = {
+  title: "Lanyard Printing in Dubai | Custom Lanyards - ZamPrint",
+  description: "Get custom lanyard printing in Dubai from ZamPrint. Choose printed, event and ID card lanyards for companies, conferences and exhibitions.",
+  keywords: [
+    "lanyard printing Dubai",
+    "custom lanyard printing Dubai",
+    "printed lanyards Dubai",
+    "event lanyards Dubai",
+    "ID card lanyards Dubai",
+    "lanyards Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/lanyard-printing-dubai",
+  },
+  openGraph: {
+    title: "Lanyard Printing in Dubai | Custom Lanyards - ZamPrint",
+    description: "Get custom lanyard printing in Dubai from ZamPrint. Choose printed, event and ID card lanyards for companies, conferences and exhibitions.",
+    url: "https://zamprint.net/lanyard-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lanyard Printing in Dubai | Custom Lanyards - ZamPrint",
+    description: "Get custom lanyard printing in Dubai from ZamPrint. Choose printed, event and ID card lanyards for companies, conferences and exhibitions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const lanyardTypes = [
   {
     title: "Custom Printed Lanyards",
