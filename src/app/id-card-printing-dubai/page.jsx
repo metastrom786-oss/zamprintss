@@ -7,6 +7,40 @@ import pvc from "@/assets/images/id card/pvc.jpg";
 import employ from "@/assets/images/id card/employ.jpg"
 import visit from "@/assets/images/id card/visit.jpg"
 import custom from "@/assets/images/id card/custom.jpg"
+
+export const metadata = {
+  title: "ID Card Printing in Dubai | Custom ID Cards - ZamPrint",
+  description: "Order ID card printing in Dubai from ZamPrint. Get PVC, employee, visitor and custom printed ID cards for companies, schools and events.",
+  keywords: [
+    "id card printing Dubai",
+    "PVC ID cards Dubai",
+    "employee ID cards Dubai",
+    "custom ID card printing Dubai",
+    "visitor ID cards Dubai",
+    "ID cards Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/id-card-printing-dubai",
+  },
+  openGraph: {
+    title: "ID Card Printing in Dubai | Custom ID Cards - ZamPrint",
+    description: "Order ID card printing in Dubai from ZamPrint. Get PVC, employee, visitor and custom printed ID cards for companies, schools and events.",
+    url: "https://zamprint.net/id-card-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ID Card Printing in Dubai | Custom ID Cards - ZamPrint",
+    description: "Order ID card printing in Dubai from ZamPrint. Get PVC, employee, visitor and custom printed ID cards for companies, schools and events.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const idCardTypes = [
   {
     title: "PVC ID Cards",
