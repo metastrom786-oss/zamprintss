@@ -8,6 +8,38 @@ import acrylicstan from "@/assets/images/wall name/Wall Name2.webp"
 import metal from "@/assets/images/wall name/Wall Name1.webp"
 import custom from "@/assets/images/wall name/Wall Name7.webp"
 
+export const metadata = {
+  title: "Wall Name Plate Printing in Dubai | ZamPrint",
+  description: "Get wall name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom wall name plates for homes, offices and buildings.",
+  keywords: [
+    "wall name plate printing Dubai",
+    "acrylic wall name plates Dubai",
+    "metal wall name plates Dubai",
+    "custom wall name plates Dubai",
+    "wall name plates Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/wall-name-plate-printing-dubai",
+  },
+  openGraph: {
+    title: "Wall Name Plate Printing in Dubai | ZamPrint",
+    description: "Get wall name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom wall name plates for homes, offices and buildings.",
+    url: "https://zamprint.net/wall-name-plate-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wall Name Plate Printing in Dubai | ZamPrint",
+    description: "Get wall name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom wall name plates for homes, offices and buildings.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const wallNamePlateTypes = [
   {
     title: "Acrylic Wall Name Plates",
