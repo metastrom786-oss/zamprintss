@@ -8,7 +8,38 @@ import glossy from "@/assets/images/busniss card/business-card-glossy.jpg";
 import premium from "@/assets/images/busniss card/business-card-premium.jpg";
 import valvet from "@/assets/images/busniss card/businesscardvalvet.jpg";
 
-
+export const metadata = {
+  title: "Business Card Printing in Dubai | ZamPrint",
+  description: "Get professional business card printing in Dubai from ZamPrint. Choose premium, matte, glossy and velvet business cards for your brand and business.",
+  keywords: [
+    "business card printing dubai",
+    "custom business card printing Dubai",
+    "business cards Dubai",
+    "premium business cards Dubai",
+    "business card printing services Dubai",
+    "cheap business card printing Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/business-card-printing-dubai",
+  },
+  openGraph: {
+    title: "Business Card Printing in Dubai | ZamPrint",
+    description: "Get professional business card printing in Dubai from ZamPrint. Choose premium, matte, glossy and velvet business cards for your brand and business.",
+    url: "https://zamprint.net/business-card-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Business Card Printing in Dubai | ZamPrint",
+    description: "Get professional business card printing in Dubai from ZamPrint. Choose premium, matte, glossy and velvet business cards for your brand and business.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const cardTypes = [
   {
