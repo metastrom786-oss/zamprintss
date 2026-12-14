@@ -8,7 +8,37 @@ import gsm80 from "@/assets/images/latterhead/3-15.jpg";
 import gsm100 from "@/assets/images/latterhead/8-20.jpg";
 import custom from "@/assets/images/latterhead/5-18.jpg"
 
-
+export const metadata = {
+  title: "Letterhead Printing in Dubai | ZamPrint",
+  description: "Order letterhead printing in Dubai from ZamPrint. Choose 70, 80 and 100 GSM custom letterheads for professional business letters and documents.",
+  keywords: [
+    "letterhead printing Dubai",
+    "custom letterhead printing Dubai",
+    "business letterheads Dubai",
+    "company letterhead printing Dubai",
+    "letterheads Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/letterhead-printing-dubai",
+  },
+  openGraph: {
+    title: "Letterhead Printing in Dubai | ZamPrint",
+    description: "Order letterhead printing in Dubai from ZamPrint. Choose 70, 80 and 100 GSM custom letterheads for professional business letters and documents.",
+    url: "https://zamprint.net/letterhead-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Letterhead Printing in Dubai | ZamPrint",
+    description: "Order letterhead printing in Dubai from ZamPrint. Choose 70, 80 and 100 GSM custom letterheads for professional business letters and documents.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const letterheadTypes = [
   {
