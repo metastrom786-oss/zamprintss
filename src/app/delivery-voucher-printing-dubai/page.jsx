@@ -8,6 +8,38 @@ import twocolor from "@/assets/images/voucher/twocolor-1-1.jpg"
 import onetwocolor from "@/assets/images/voucher/onecolor-1-2.jpg"
 import twoonecolor from "@/assets/images/voucher/twocolor-1-2.jpg"
 
+export const metadata = {
+  title: "Delivery Voucher Printing in Dubai | ZamPrint",
+  description: "Order delivery voucher printing in Dubai from ZamPrint. Choose one color and two color delivery vouchers for your business deliveries and records.",
+  keywords: [
+    "delivery voucher printing Dubai",
+    "voucher printing Dubai",
+    "custom delivery vouchers Dubai",
+    "delivery note printing Dubai",
+    "business voucher printing Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/delivery-voucher-printing-dubai",
+  },
+  openGraph: {
+    title: "Delivery Voucher Printing in Dubai | ZamPrint",
+    description: "Order delivery voucher printing in Dubai from ZamPrint. Choose one color and two color delivery vouchers for your business deliveries and records.",
+    url: "https://zamprint.net/delivery-voucher-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Delivery Voucher Printing in Dubai | ZamPrint",
+    description: "Order delivery voucher printing in Dubai from ZamPrint. Choose one color and two color delivery vouchers for your business deliveries and records.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const voucherTypes = [
   {
       title: "One Color Printing 1+1",
