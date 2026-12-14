@@ -6,6 +6,39 @@ import small from "@/assets/images/sail flag/sail-2.jpeg";
 import medium from "@/assets/images/sail flag/7-9.jpg";
 import large from "@/assets/images/sail flag/5-8.jpg";
 import custom from "@/assets/images/sail flag/Sail-flag-black.jpeg";
+
+export const metadata = {
+  title: "Sail Flag Printing in Dubai | ZamPrint",
+  description: "Order sail flag printing in Dubai from ZamPrint. Choose small, medium, large and custom sail flags for outdoor advertising and promotions.",
+  keywords: [
+    "sail flag printing Dubai",
+    "custom sail flags Dubai",
+    "feather sail flags Dubai",
+    "promotional flags Dubai",
+    "sail flags Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/sail-flag-printing-dubai",
+  },
+  openGraph: {
+    title: "Sail Flag Printing in Dubai | ZamPrint",
+    description: "Order sail flag printing in Dubai from ZamPrint. Choose small, medium, large and custom sail flags for outdoor advertising and promotions.",
+    url: "https://zamprint.net/sail-flag-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sail Flag Printing in Dubai | ZamPrint",
+    description: "Order sail flag printing in Dubai from ZamPrint. Choose small, medium, large and custom sail flags for outdoor advertising and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const sailFlagTypes = [
   {
     title: "Small Sail Flags",
