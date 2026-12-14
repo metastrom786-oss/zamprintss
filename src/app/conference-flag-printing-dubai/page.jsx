@@ -8,6 +8,37 @@ import international from "@/assets/images/confrane flag/medum.webp";
 import corporate from "@/assets/images/confrane flag/large.jpg";
 import custom from "@/assets/images/confrane flag/1-9.jpg";
 
+export const metadata = {
+  title: "Conference Flag Printing in Dubai | ZamPrint",
+  description: "Order conference flag printing in Dubai from ZamPrint. Get country, corporate and custom conference flags for offices, events and meetings.",
+  keywords: [
+    "conference flag printing Dubai",
+    "custom conference flags Dubai",
+    "country flags Dubai",
+    "corporate conference flags Dubai",
+    "conference flags Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/conference-flag-printing-dubai",
+  },
+  openGraph: {
+    title: "Conference Flag Printing in Dubai | ZamPrint",
+    description: "Order conference flag printing in Dubai from ZamPrint. Get country, corporate and custom conference flags for offices, events and meetings.",
+    url: "https://zamprint.net/conference-flag-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Conference Flag Printing in Dubai | ZamPrint",
+    description: "Order conference flag printing in Dubai from ZamPrint. Get country, corporate and custom conference flags for offices, events and meetings.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const flagTypes = [
   {
