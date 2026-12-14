@@ -8,6 +8,38 @@ import A4flyer from "@/assets/images/flayrs/8-14.jpg"
 import doubleside from "@/assets/images/flayrs/doubleside.jpg"
 import dlflyer from "@/assets/images/flayrs/DL-Flyer_printing.jpg"
 
+export const metadata = {
+  title: "Flyer Printing in Dubai | ZamPrint",
+  description: "Get professional flyer printing in Dubai from ZamPrint. Choose high-quality A4, A5 and DL flyers for business promotions, marketing and events.",
+  keywords: [
+    "flyer printing dubai",
+    "custom flyer printing Dubai",
+    "flyer printing services Dubai",
+    "A4 flyer printing Dubai",
+    "A5 flyer printing Dubai",
+    "DL flyer printing Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/flyer-printing-dubai",
+  },
+  openGraph: {
+    title: "Flyer Printing in Dubai | ZamPrint",
+    description: "Get professional flyer printing in Dubai from ZamPrint. Choose high-quality A4, A5 and DL flyers for business promotions, marketing and events.",
+    url: "https://zamprint.net/flyer-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Flyer Printing in Dubai | ZamPrint",
+    description: "Get professional flyer printing in Dubai from ZamPrint. Choose high-quality A4, A5 and DL flyers for business promotions, marketing and events.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const flyerTypes = [
   {
