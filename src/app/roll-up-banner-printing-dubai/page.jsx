@@ -7,6 +7,39 @@ import standard from "@/assets/images/roll up baner/3.jpg";
 import premium from "@/assets/images/roll up baner/4-9.jpg";
 import double from "@/assets/images/roll up baner/5.jpg";
 import custom from "@/assets/images/roll up baner/11-8.jpg";
+
+export const metadata = {
+  title: "Roll Up Banner Printing in Dubai | ZamPrint",
+  description: "Get roll up banner printing in Dubai from ZamPrint. Choose standard, premium and custom roll up banners for events, exhibitions and shops.",
+  keywords: [
+    "roll up banner printing Dubai",
+    "custom roll up banners Dubai",
+    "rollup standee Dubai",
+    "banner printing Dubai",
+    "exhibition banners Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/roll-up-banner-printing-dubai",
+  },
+  openGraph: {
+    title: "Roll Up Banner Printing in Dubai | ZamPrint",
+    description: "Get roll up banner printing in Dubai from ZamPrint. Choose standard, premium and custom roll up banners for events, exhibitions and shops.",
+    url: "https://zamprint.net/roll-up-banner-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Roll Up Banner Printing in Dubai | ZamPrint",
+    description: "Get roll up banner printing in Dubai from ZamPrint. Choose standard, premium and custom roll up banners for events, exhibitions and shops.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const bannerTypes = [
   {
     title: "Standard Roll Up Banners",
