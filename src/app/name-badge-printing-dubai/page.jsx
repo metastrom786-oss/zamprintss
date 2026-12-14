@@ -8,6 +8,38 @@ import metal from "@/assets/images/badges/5-17.jpg"
 import magnetic from "@/assets/images/badges/2-18.jpg"
 import custom from "@/assets/images/badges/9-17.jpg"
 
+export const metadata = {
+  title: "Name Badge Printing in Dubai | ZamPrint",
+  description: "Get custom name badge printing in Dubai from ZamPrint. Choose acrylic, metal and magnetic name badges for staff, events and businesses.",
+  keywords: [
+    "name badge printing Dubai",
+    "custom name badges Dubai",
+    "acrylic name badges Dubai",
+    "magnetic name badges Dubai",
+    "staff name badges Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/name-badge-printing-dubai",
+  },
+  openGraph: {
+    title: "Name Badge Printing in Dubai | ZamPrint",
+    description: "Get custom name badge printing in Dubai from ZamPrint. Choose acrylic, metal and magnetic name badges for staff, events and businesses.",
+    url: "https://zamprint.net/name-badge-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Name Badge Printing in Dubai | ZamPrint",
+    description: "Get custom name badge printing in Dubai from ZamPrint. Choose acrylic, metal and magnetic name badges for staff, events and businesses.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const badgeTypes = [
   {
      title: "Custom Name Badges",
