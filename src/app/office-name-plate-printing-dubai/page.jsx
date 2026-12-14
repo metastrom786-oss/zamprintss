@@ -8,6 +8,38 @@ import acrylicstan from "@/assets/images/office name/V-2-1.png"
 import metal from "@/assets/images/office name/2.jpg"
 import custom from "@/assets/images/office name/V-1-1.png"
 
+export const metadata = {
+  title: "Office Name Plate Printing in Dubai | ZamPrint",
+  description: "Get office name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom office name plates for companies and workplaces.",
+  keywords: [
+    "office name plate printing Dubai",
+    "acrylic office name plates Dubai",
+    "metal office name plates Dubai",
+    "custom office name plates Dubai",
+    "office name plates Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/office-name-plate-printing-dubai",
+  },
+  openGraph: {
+    title: "Office Name Plate Printing in Dubai | ZamPrint",
+    description: "Get office name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom office name plates for companies and workplaces.",
+    url: "https://zamprint.net/office-name-plate-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Office Name Plate Printing in Dubai | ZamPrint",
+    description: "Get office name plate printing in Dubai from ZamPrint. Choose acrylic, metal and custom office name plates for companies and workplaces.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const officeNamePlateTypes = [
   {
     title: "Acrylic Office Name Plates",
