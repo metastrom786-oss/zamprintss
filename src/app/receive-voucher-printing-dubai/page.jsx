@@ -8,6 +8,37 @@ import twocolor from "@/assets/images/voucher/twocolor-1-1.jpg"
 import onetwocolor from "@/assets/images/voucher/onecolor-1-2.jpg"
 import twoonecolor from "@/assets/images/voucher/twocolor-1-2.jpg"
 
+export const metadata = {
+  title: "Receive Voucher Printing in Dubai | ZamPrint",
+  description: "Order receive voucher printing in Dubai from ZamPrint. Choose one color and two color receive vouchers for business receipts and records.",
+  keywords: [
+    "receive voucher printing Dubai",
+    "voucher printing Dubai",
+    "custom receive vouchers Dubai",
+    "receipt voucher printing Dubai",
+    "business vouchers Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/receive-voucher-printing-dubai",
+  },
+  openGraph: {
+    title: "Receive Voucher Printing in Dubai | ZamPrint",
+    description: "Order receive voucher printing in Dubai from ZamPrint. Choose one color and two color receive vouchers for business receipts and records.",
+    url: "https://zamprint.net/receive-voucher-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Receive Voucher Printing in Dubai | ZamPrint",
+    description: "Order receive voucher printing in Dubai from ZamPrint. Choose one color and two color receive vouchers for business receipts and records.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const voucherTypes = [
   {
