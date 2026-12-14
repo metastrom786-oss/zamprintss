@@ -8,6 +8,39 @@ import metal from "@/assets/images/pen/2-6.jpg"
 import executive from "@/assets/images/pen/1-7.jpg"
 import custom from "@/assets/images/pen/3-7.jpg"
 
+export const metadata = {
+  title: "Pen Printing in Dubai | Custom Pens - ZamPrint",
+  description: "Get custom pen printing in Dubai from ZamPrint. Choose plastic, metal and logo printed pens for corporate branding, gifts and promotions.",
+  keywords: [
+    "pen printing Dubai",
+    "custom pen printing Dubai",
+    "logo pens Dubai",
+    "promotional pens Dubai",
+    "corporate pens Dubai",
+    "printed pens Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/pen-printing-dubai",
+  },
+  openGraph: {
+    title: "Pen Printing in Dubai | Custom Pens - ZamPrint",
+    description: "Get custom pen printing in Dubai from ZamPrint. Choose plastic, metal and logo printed pens for corporate branding, gifts and promotions.",
+    url: "https://zamprint.net/pen-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Pen Printing in Dubai | Custom Pens - ZamPrint",
+    description: "Get custom pen printing in Dubai from ZamPrint. Choose plastic, metal and logo printed pens for corporate branding, gifts and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const penTypes = [
   {
     title: "Plastic Promotional Pens",
