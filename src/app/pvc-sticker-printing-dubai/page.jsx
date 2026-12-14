@@ -7,6 +7,40 @@ import transparent from "@/assets/images/pvc sticker/4-11.jpg";
 import whitep from "@/assets/images/pvc sticker/white.jpg"
 import waterproof from "@/assets/images/pvc sticker/waterproof.jpg"
 import custom from "@/assets/images/pvc sticker/2-11.jpg"
+
+export const metadata = {
+  title: "PVC Sticker Printing in Dubai | ZamPrint",
+  description: "Get high-quality PVC sticker printing in Dubai from ZamPrint. Order custom PVC stickers for product labels, branding, packaging and promotions.",
+  keywords: [
+    "PVC sticker printing Dubai",
+    "custom PVC stickers Dubai",
+    "PVC label printing Dubai",
+    "waterproof PVC stickers Dubai",
+    "PVC sticker printing services Dubai",
+    "transparent PVC stickers Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/pvc-sticker-printing-dubai",
+  },
+  openGraph: {
+    title: "PVC Sticker Printing in Dubai | ZamPrint",
+    description: "Get high-quality PVC sticker printing in Dubai from ZamPrint. Order custom PVC stickers for product labels, branding, packaging and promotions.",
+    url: "https://zamprint.net/pvc-sticker-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PVC Sticker Printing in Dubai | ZamPrint",
+    description: "Get high-quality PVC sticker printing in Dubai from ZamPrint. Order custom PVC stickers for product labels, branding, packaging and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const stickerTypes = [
   {
     title: "Custom PVC Stickers",
