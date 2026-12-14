@@ -8,6 +8,42 @@ import polo from "@/assets/images/t-shirt/t-shirt-printing5.jpg"
 import neck from "@/assets/images/t-shirt/t-shirt-printing8.jpg"
 import custom from "@/assets/images/t-shirt/Total-1-scaled-1.webp"
 
+export const metadata = {
+  title: "T-Shirt Printing in Dubai | Custom T-Shirts - ZamPrint",
+  description: "Get custom T-shirt printing in Dubai from ZamPrint. Choose quality printed T-shirts for businesses, events, promotions and personalized gifts.",
+  keywords: [
+    "t shirt printing Dubai",
+    "custom t shirt printing Dubai",
+    "personalized t shirts Dubai",
+    "DTF printing Dubai",
+    "corporate t shirt printing Dubai",
+    "promotional t shirts Dubai",
+    "Round Neck T-Shirt DTF printing Dubai",
+    "Round Neck T-Shirt with Embroidery",
+    "Polo T-Shirt with Embroidery printing Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/t-shirt-printing-dubai",
+  },
+  openGraph: {
+    title: "T-Shirt Printing in Dubai | Custom T-Shirts - ZamPrint",
+    description: "Get custom T-shirt printing in Dubai from ZamPrint. Choose quality printed T-shirts for businesses, events, promotions and personalized gifts.",
+    url: "https://zamprint.net/t-shirt-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "T-Shirt Printing in Dubai | Custom T-Shirts - ZamPrint",
+    description: "Get custom T-shirt printing in Dubai from ZamPrint. Choose quality printed T-shirts for businesses, events, promotions and personalized gifts.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const tShirtTypes = [
   {
     title: "Custom Printed T-Shirts",
