@@ -8,6 +8,39 @@ import promotional from "@/assets/images/dei cut/7-12.jpg"
 import product from "@/assets/images/vinyl sticker/1-12.jpg"
 import custom from "@/assets/images/dei cut/3-1.webp"
 
+export const metadata = {
+  title: "Custom Sticker Printing in Dubai | ZamPrint",
+  description: "Order custom sticker printing in Dubai from ZamPrint. Personalize stickers for your business, products, packaging, labels and promotional needs.",
+  keywords: [
+    "custom sticker printing Dubai",
+    "custom stickers Dubai",
+    "personalized stickers Dubai",
+    "business stickers Dubai",
+    "custom label printing Dubai",
+    "promotional stickers Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/custom-sticker-printing-dubai",
+  },
+  openGraph: {
+    title: "Custom Sticker Printing in Dubai | ZamPrint",
+    description: "Order custom sticker printing in Dubai from ZamPrint. Personalize stickers for your business, products, packaging, labels and promotional needs.",
+    url: "https://zamprint.net/custom-sticker-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Custom Sticker Printing in Dubai | ZamPrint",
+    description: "Order custom sticker printing in Dubai from ZamPrint. Personalize stickers for your business, products, packaging, labels and promotional needs.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const stickerTypes = [
   {
     title: "Custom Logo Stickers",
