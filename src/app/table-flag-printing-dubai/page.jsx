@@ -7,6 +7,39 @@ import standard from "@/assets/images/table flag/12-9.jpg";
 import desk from "@/assets/images/table flag/6-8.jpg";
 import promotional from "@/assets/images/table flag/V-2-2.png";
 import custom from "@/assets/images/table flag/V-3-2.png";
+
+export const metadata = {
+  title: "Table Flag Printing in Dubai | ZamPrint",
+  description: "Get table flag printing in Dubai from ZamPrint. Choose standard, desk and custom table flags for offices, conferences and events.",
+  keywords: [
+    "table flag printing Dubai",
+    "custom table flags Dubai",
+    "desk flags Dubai",
+    "conference table flags Dubai",
+    "table flags Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/table-flag-printing-dubai",
+  },
+  openGraph: {
+    title: "Table Flag Printing in Dubai | ZamPrint",
+    description: "Get table flag printing in Dubai from ZamPrint. Choose standard, desk and custom table flags for offices, conferences and events.",
+    url: "https://zamprint.net/table-flag-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Table Flag Printing in Dubai | ZamPrint",
+    description: "Get table flag printing in Dubai from ZamPrint. Choose standard, desk and custom table flags for offices, conferences and events.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const flagTypes = [
   {
     title: "Standard Table Flags",
