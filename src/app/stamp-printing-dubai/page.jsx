@@ -8,6 +8,41 @@ import rubber from "@/assets/images/stamp/rubber.jpg";
 import company from "@/assets/images/stamp/company.jpg";
 import custom from "@/assets/images/stamp/custom.jpg";
 
+export const metadata = {
+  title: "Stamp Printing in Dubai | Custom Stamps - ZamPrint",
+  description: "Order custom stamp printing in Dubai from ZamPrint. Get personalized business stamps, company stamps and office stamps for your daily business needs.",
+  keywords: [
+    "stamp printing Dubai",
+    "custom stamp printing Dubai",
+    "company stamp Dubai",
+    "business stamp Dubai",
+    "rubber stamp printing Dubai",
+    "self-inking stamps Dubai",
+    "office stamp printing Dubai",
+    "personalized stamps Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/stamp-printing-dubai",
+  },
+  openGraph: {
+    title: "Stamp Printing in Dubai | Custom Stamps - ZamPrint",
+    description: "Order custom stamp printing in Dubai from ZamPrint. Get personalized business stamps, company stamps and office stamps for your daily business needs.",
+    url: "https://zamprint.net/stamp-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Stamp Printing in Dubai | Custom Stamps - ZamPrint",
+    description: "Order custom stamp printing in Dubai from ZamPrint. Get personalized business stamps, company stamps and office stamps for your daily business needs.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const stampTypes = [
   {
     title: "Self-Inking Stamps",
