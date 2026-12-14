@@ -8,6 +8,38 @@ import stainless from "@/assets/images/door name/V-1.jpg"
 import acrylicstan from "@/assets/images/door name/6-10.jpg"
 import dobule from "@/assets/images/door name/V-3-3.png"
 
+export const metadata = {
+  title: "Door Name Plate Printing in Dubai | ZamPrint",
+  description: "Order door name plate printing in Dubai from ZamPrint. Choose acrylic and stainless steel door name plates for homes, offices and businesses.",
+  keywords: [
+    "door name plate printing Dubai",
+    "acrylic door name plates Dubai",
+    "stainless steel name plates Dubai",
+    "custom door name plates Dubai",
+    "door name plates Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/door-name-plate-printing-dubai",
+  },
+  openGraph: {
+    title: "Door Name Plate Printing in Dubai | ZamPrint",
+    description: "Order door name plate printing in Dubai from ZamPrint. Choose acrylic and stainless steel door name plates for homes, offices and businesses.",
+    url: "https://zamprint.net/door-name-plate-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Door Name Plate Printing in Dubai | ZamPrint",
+    description: "Order door name plate printing in Dubai from ZamPrint. Choose acrylic and stainless steel door name plates for homes, offices and businesses.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const namePlateTypes = [
   {
     title: "Acrylic Door Name Plates",
