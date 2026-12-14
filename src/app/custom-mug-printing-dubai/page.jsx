@@ -8,6 +8,39 @@ import single from "@/assets/images/mug/mugs4.jpg"
 import two from "@/assets/images/mug/Two-Tone-Mugs-with-Sublimation-Printing.webp"
 import custom from "@/assets/images/mug/22.jpg"
 
+export const metadata = {
+  title: "Custom Mug Printing in Dubai | ZamPrint",
+  description: "Get custom mug printing in Dubai from ZamPrint. Choose sublimation, single tone and two tone mugs for gifts, branding and business promotions.",
+  keywords: [
+    "custom mug printing Dubai",
+    "mug printing Dubai",
+    "sublimation mugs Dubai",
+    "personalized mugs Dubai",
+    "promotional mugs Dubai",
+    "custom mugs Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/custom-mug-printing-dubai",
+  },
+  openGraph: {
+    title: "Custom Mug Printing in Dubai | ZamPrint",
+    description: "Get custom mug printing in Dubai from ZamPrint. Choose sublimation, single tone and two tone mugs for gifts, branding and business promotions.",
+    url: "https://zamprint.net/custom-mug-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Custom Mug Printing in Dubai | ZamPrint",
+    description: "Get custom mug printing in Dubai from ZamPrint. Choose sublimation, single tone and two tone mugs for gifts, branding and business promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const mugTypes = [
   {
     title: "Sublimation Mugs",
