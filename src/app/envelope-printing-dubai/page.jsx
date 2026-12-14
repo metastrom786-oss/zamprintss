@@ -8,6 +8,39 @@ import A5 from "@/assets/images/envelop/a5-envelope.webp";
 import A4 from "@/assets/images/envelop/A4.jpg";
 import custom from "@/assets/images/envelop/custom.jpg";
 
+export const metadata = {
+  title: "Envelope Printing in Dubai | Custom Envelopes - ZamPrint",
+  description: "Get professional envelope printing in Dubai from ZamPrint. Choose DL, A5 and A4 custom envelopes for business letters, documents and branding.",
+  keywords: [
+    "envelope printing Dubai",
+    "custom envelope printing Dubai",
+    "DL envelope printing Dubai",
+    "A4 envelope printing Dubai",
+    "A5 envelope printing Dubai",
+    "business envelopes Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/envelope-printing-dubai",
+  },
+  openGraph: {
+    title: "Envelope Printing in Dubai | Custom Envelopes - ZamPrint",
+    description: "Get professional envelope printing in Dubai from ZamPrint. Choose DL, A5 and A4 custom envelopes for business letters, documents and branding.",
+    url: "https://zamprint.net/envelope-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Envelope Printing in Dubai | Custom Envelopes - ZamPrint",
+    description: "Get professional envelope printing in Dubai from ZamPrint. Choose DL, A5 and A4 custom envelopes for business letters, documents and branding.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const envelopeTypes = [
   {
      title: "Ready Matte DL Envelopes",
