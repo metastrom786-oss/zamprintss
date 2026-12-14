@@ -8,6 +8,37 @@ import twocolor from "@/assets/images/voucher/twocolor-1-1.jpg"
 import onetwocolor from "@/assets/images/voucher/onecolor-1-2.jpg"
 import twoonecolor from "@/assets/images/voucher/twocolor-1-2.jpg"
 
+export const metadata = {
+  title: "Payment Voucher Printing in Dubai | ZamPrint",
+  description: "Order payment voucher printing in Dubai from ZamPrint. Choose one color and two color payment vouchers for business payments and accounts.",
+  keywords: [
+    "payment voucher printing Dubai",
+    "voucher printing Dubai",
+    "custom payment vouchers Dubai",
+    "payment voucher book Dubai",
+    "business vouchers Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/payment-voucher-printing-dubai",
+  },
+  openGraph: {
+    title: "Payment Voucher Printing in Dubai | ZamPrint",
+    description: "Order payment voucher printing in Dubai from ZamPrint. Choose one color and two color payment vouchers for business payments and accounts.",
+    url: "https://zamprint.net/payment-voucher-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Payment Voucher Printing in Dubai | ZamPrint",
+    description: "Order payment voucher printing in Dubai from ZamPrint. Choose one color and two color payment vouchers for business payments and accounts.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 const voucherTypes = [
   {
