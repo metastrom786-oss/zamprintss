@@ -7,6 +7,39 @@ import small from "@/assets/images/flag/8-10.jpg";
 import medium from "@/assets/images/flag/9-8.jpg";
 import large from "@/assets/images/flag/10-8.jpg";
 import custom from "@/assets/images/flag/3-9.jpg";
+
+export const metadata = {
+  title: "L Shape Flag Printing in Dubai | ZamPrint",
+  description: "Order L shape flag printing in Dubai from ZamPrint. Choose small, medium, large and custom L shape flags for events, shops and promotions.",
+  keywords: [
+    "l shape flag printing Dubai",
+    "custom l shape flags Dubai",
+    "feather flags Dubai",
+    "promotional flags Dubai",
+    "l shape flags Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/l-shape-flag-printing-dubai",
+  },
+  openGraph: {
+    title: "L Shape Flag Printing in Dubai | ZamPrint",
+    description: "Order L shape flag printing in Dubai from ZamPrint. Choose small, medium, large and custom L shape flags for events, shops and promotions.",
+    url: "https://zamprint.net/l-shape-flag-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "L Shape Flag Printing in Dubai | ZamPrint",
+    description: "Order L shape flag printing in Dubai from ZamPrint. Choose small, medium, large and custom L shape flags for events, shops and promotions.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const flagTypes = [
   {
     title: "Small L Shape Flags",
