@@ -8,6 +8,38 @@ import metal from "@/assets/images/bottle/bottles3.jpg"
 import plastic from "@/assets/images/bottle/bottles6.jpg"
 import temperature from "@/assets/images/bottle/temp.jpg"
 
+export const metadata = {
+  title: "Water Bottle Printing in Dubai | ZamPrint",
+  description: "Order custom water bottle printing in Dubai from ZamPrint. Choose stainless steel, metal and plastic printed bottles for branding and gifts.",
+  keywords: [
+    "water bottle printing Dubai",
+    "custom water bottles Dubai",
+    "printed bottles Dubai",
+    "promotional bottles Dubai",
+    "stainless steel bottles Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/water-bottle-printing-dubai",
+  },
+  openGraph: {
+    title: "Water Bottle Printing in Dubai | ZamPrint",
+    description: "Order custom water bottle printing in Dubai from ZamPrint. Choose stainless steel, metal and plastic printed bottles for branding and gifts.",
+    url: "https://zamprint.net/water-bottle-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Water Bottle Printing in Dubai | ZamPrint",
+    description: "Order custom water bottle printing in Dubai from ZamPrint. Choose stainless steel, metal and plastic printed bottles for branding and gifts.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const bottleTypes = [
   {
     title: "Stainless Steel Water Bottles",
