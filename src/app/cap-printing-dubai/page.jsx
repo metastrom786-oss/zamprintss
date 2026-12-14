@@ -7,6 +7,40 @@ import panel from "@/assets/images/cap/5 panal.jpg";
 import embroidered from "@/assets/images/cap/Embroidered.jpg"
 import sandwich from "@/assets/images/cap/sandwich.webp"
 import custom from "@/assets/images/cap/custom.jpg"
+
+export const metadata = {
+  title: "Cap Printing in Dubai | Custom Caps - ZamPrint",
+  description: "Get custom cap printing in Dubai from ZamPrint. Choose printed, DTF and embroidered caps for businesses, teams, events and promotions in Dubai.",
+  keywords: [
+    "cap printing Dubai",
+    "custom cap printing Dubai",
+    "embroidered caps Dubai",
+    "DTF cap printing Dubai",
+    "promotional caps Dubai",
+    "custom printed caps Dubai",
+  ],
+  alternates: {
+    canonical: "https://zamprint.net/cap-printing-dubai",
+  },
+  openGraph: {
+    title: "Cap Printing in Dubai | Custom Caps - ZamPrint",
+    description: "Get custom cap printing in Dubai from ZamPrint. Choose printed, DTF and embroidered caps for businesses, teams, events and promotions in Dubai.",
+    url: "https://zamprint.net/cap-printing-dubai",
+    siteName: "ZamPrint",
+    locale: "en_AE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cap Printing in Dubai | Custom Caps - ZamPrint",
+    description: "Get custom cap printing in Dubai from ZamPrint. Choose printed, DTF and embroidered caps for businesses, teams, events and promotions in Dubai.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
 const capTypes = [
   {
     title: "Custom Printed Caps",
