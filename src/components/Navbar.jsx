@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 
 const menus = [
@@ -31,7 +31,6 @@ const menus = [
       { name: "Door Name plate", href: "/door-name-plate-printing-dubai" },
       { name: "Desk Name plate", href: "/desk-name-plate-printing-dubai" },
       { name: "Walls Name plate", href: "/wall-name-plate-printing-dubai" },
-      
       { name: "Office Name plate", href: "/office-name-plate-printing-dubai" },
     ],
   },
@@ -73,13 +72,95 @@ const menus = [
 ];
 
 export default function Navbar() {
+  const sliderRef = useRef(null);
   const [openMenu, setOpenMenu] = useState(null);
 
-  return (
-    <nav className="relative z-50 border-b border-[#0875E8] bg-[#071B3A] px-6 py-4">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-7">
+  const slide = (direction) => {
+    if (sliderRef.current) {
+      sliderRef.current.scrollBy({
+        left: direction * 180,
+        behavior: "smooth",
+      });
+    }
+  };
 
-        {/* Home Link */}
+  return (
+    <nav className="relative z-50 w-full border-b border-[#0875E8] bg-[#071B3A]">
+
+      {/* MOBILE ARROW SLIDER */}
+      <div className="flex w-full items-center md:hidden">
+
+        <button
+          type="button"
+          onClick={() => slide(-1)}
+          aria-label="Previous menu"
+          className="flex h-12 w-9 shrink-0 items-center justify-center text-white hover:text-[#08B9ED]"
+        >
+          <span className="text-2xl">‹</span>
+        </button>
+
+        <div
+          ref={sliderRef}
+          className="flex min-w-0 flex-1 items-center gap-6 overflow-x-auto whitespace-nowrap scroll-smooth py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        >
+          <Link
+            href="/"
+            onClick={() => setOpenMenu(null)}
+            className="shrink-0 text-sm font-bold text-white hover:text-[#08B9ED]"
+          >
+            Home
+          </Link>
+
+          {menus.map((menu) => (
+            <button
+              key={menu.name}
+              type="button"
+              onClick={() =>
+                setOpenMenu(openMenu === menu.name ? null : menu.name)
+              }
+              className={`shrink-0 text-sm font-semibold transition ${
+                openMenu === menu.name
+                  ? "text-[#08B9ED]"
+                  : "text-white hover:text-[#08B9ED]"
+              }`}
+            >
+              {menu.name}
+            </button>
+          ))}
+        </div>
+
+        <button
+          type="button"
+          onClick={() => slide(1)}
+          aria-label="Next menu"
+          className="flex h-12 w-9 shrink-0 items-center justify-center text-white hover:text-[#08B9ED]"
+        >
+          <span className="text-2xl">›</span>
+        </button>
+
+      </div>
+
+      {/* MOBILE SELECTED CATEGORY DROPDOWN */}
+      {openMenu && (
+        <div className="border-t border-blue-900 bg-white py-2 md:hidden">
+          {menus
+            .find((menu) => menu.name === openMenu)
+            ?.categories.map((category) => (
+              <Link
+                key={category.href}
+                href={category.href}
+                onClick={() => setOpenMenu(null)}
+                className="block break-words px-5 py-3 text-sm font-semibold text-[#0875E8] hover:bg-blue-50"
+              >
+                {category.name}
+              </Link>
+            ))}
+        </div>
+      )}
+
+      {/* DESKTOP NAVBAR - ORIGINAL DROPDOWNS */}
+      <div className="mx-auto hidden max-w-7xl flex-wrap items-center justify-center gap-7 px-6 py-4 md:flex">
+
         <Link
           href="/"
           className="text-base font-bold text-white transition hover:text-[#08B9ED]"
@@ -87,43 +168,32 @@ export default function Navbar() {
           Home
         </Link>
 
-        {/* Dropdown Menus */}
         {menus.map((menu) => (
-          <div
-            key={menu.name}
-            className="relative"
-            onMouseEnter={() => setOpenMenu(menu.name)}
-            onMouseLeave={() => setOpenMenu(null)}
-          >
+          <div key={menu.name} className="group relative">
+
             <button
               type="button"
-              onClick={() =>
-                setOpenMenu(openMenu === menu.name ? null : menu.name)
-              }
               className="flex items-center gap-2 py-2 text-base font-bold text-white transition hover:text-[#08B9ED]"
             >
               {menu.name}
               <span className="text-xs">▼</span>
             </button>
 
-            {/* Dropdown List */}
-            {openMenu === menu.name && (
-              <div className="absolute left-0 top-full min-w-60 rounded-xl border border-blue-100 bg-white py-2 shadow-xl">
-                {menu.categories.map((category) => (
-                  <Link
-                    key={category.href}
-                    href={category.href}
-                    onClick={() => setOpenMenu(null)}
-                    className="block px-5 py-3 text-sm font-semibold text-[#0875E8] transition hover:bg-blue-50 hover:pl-7 hover:text-[#071B3A]"
-                  >
-                    {category.name}
-                  </Link>
-                ))}
-              </div>
-            )}
+            <div className="invisible absolute left-0 top-full z-50 mt-1 w-60 translate-y-2 rounded-xl border border-blue-100 bg-white py-2 opacity-0 shadow-xl transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+
+              {menu.categories.map((category) => (
+                <Link
+                  key={category.href}
+                  href={category.href}
+                  className="block px-5 py-3 text-sm font-semibold text-[#0875E8] transition hover:bg-blue-50 hover:pl-7 hover:text-[#071B3A]"
+                >
+                  {category.name}
+                </Link>
+              ))}
+
+            </div>
           </div>
         ))}
-
       </div>
     </nav>
   );
