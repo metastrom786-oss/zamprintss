@@ -68,7 +68,7 @@ export default function Hero() {
             </p>
           )}
 
-          <h1 className="mb-5 text-4xl font-extrabold leading-tight text-white md:text-6xl">
+          <h1 className="mb-5 break-words text-4xl font-extrabold leading-tight text-white md:text-5xl lg:text-6xl">
             {currentSlide.heading}
             <span className="block text-[#08B9ED]">
               {currentSlide.highlight}
