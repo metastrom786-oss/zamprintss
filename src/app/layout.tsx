@@ -21,6 +21,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zamprint.net"),
+  verification: {
+    google: "9EazrXx2GoiTYKpCRyPJAbcfJKqms8CrFtVAqOlGVfc",
+  },
   title: {
     default: "Printing Services in Dubai | ZamPrint",
     template: "%s",
