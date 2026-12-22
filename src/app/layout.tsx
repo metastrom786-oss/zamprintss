@@ -21,6 +21,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://zamprint.net"),
+  // Google Search Console verification - re-deployed 2026-12-22
   verification: {
     google: "9EazrXx2GoiTYKpCRyPJAbcfJKqms8CrFtVAqOlGVfc",
   },
