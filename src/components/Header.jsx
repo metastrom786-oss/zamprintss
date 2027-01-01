@@ -12,7 +12,7 @@ const SEARCH_ITEMS = [
   { name: "Brochures", href: "/brochure-printing-dubai", category: "Digital & Marketing", keywords: "brochure booklet catalogue catalog" },
   { name: "Letterheads", href: "/letterhead-printing-dubai", category: "Digital & Marketing", keywords: "letterhead letter head stationery" },
   { name: "Envelopes", href: "/envelope-printing-dubai", category: "Digital & Marketing", keywords: "envelope envelop" },
-  { name: "Stamps", href: "/stamp-printing-dubai", category: "Digital & Marketing", keywords: "stamp rubber stamp self ink company stamp" },
+  { name: "Stamps", href: "/stamps-making-dubai", category: "Digital & Marketing", keywords: "stamp rubber stamp self ink company stamp" },
   { name: "Receive Voucher", href: "/receive-voucher-printing-dubai", category: "Offset", keywords: "receive voucher receipt" },
   { name: "Payment Voucher", href: "/payment-voucher-printing-dubai", category: "Offset", keywords: "payment voucher receipt" },
   { name: "Gate Pass Voucher", href: "/gate-pass-voucher-printing-dubai", category: "Offset", keywords: "gate pass voucher" },

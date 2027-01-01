@@ -13,7 +13,7 @@ const menus = [
       { name: "Brochures", href: "/brochure-printing-dubai" },
       { name: "Letterheads", href: "/letterhead-printing-dubai" },
       { name: "Envelopes", href: "/envelope-printing-dubai" },
-      { name: "Stamps", href: "/stamp-printing-dubai" },
+      { name: "Stamps", href: "/stamps-making-dubai" },
     ],
   },
   {
