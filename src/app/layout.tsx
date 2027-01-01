@@ -32,12 +32,14 @@ export const metadata: Metadata = {
   description:
     "Looking for professional printing services in Dubai? ZamPrint offers business cards, flyers, stickers, stamps, T-shirts and custom printing solutions.",
   keywords: [
-    "printing services in dubai",
+    "printing services in Dubai",
+    "digital printing services in Dubai",
     "printing company in Dubai",
+    "printing companies in Dubai",
     "digital printing Dubai",
-    "custom printing services Dubai",
-    "online printing Dubai",
     "printing shop in Dubai",
+    "printing Dubai",
+    "custom printing services Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/",
@@ -47,6 +49,7 @@ export const metadata: Metadata = {
     description:
       "Looking for professional printing services in Dubai? ZamPrint offers business cards, flyers, stickers, stamps, T-shirts and custom printing solutions.",
     url: "https://zamprint.net/",
+    images: [{ url: "https://zamprint.net/Images/zamprint-logo.png", alt: "ZamPrint printing services in Dubai" }],
     siteName: "ZamPrint",
     locale: "en_AE",
     type: "website",
