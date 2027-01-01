@@ -18,6 +18,8 @@ export const metadata = {
     "event lanyards Dubai",
     "ID card lanyards Dubai",
     "lanyards Dubai",
+    "lanyard suppliers in Dubai",
+    "custom lanyards",
   ],
   alternates: {
     canonical: "https://zamprint.net/lanyard-printing-dubai",
