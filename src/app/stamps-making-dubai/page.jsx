@@ -127,7 +127,7 @@ export default function CustomStampsPage() {
               </span>
 
               <h1 className="mt-6 text-4xl font-extrabold leading-tight md:text-6xl">
-                Custom Stamp Making
+                Custom Stamps Making
                 <span className="block text-[#08B9ED]">
                   in Dubai
                 </span>
