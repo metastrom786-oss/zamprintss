@@ -17,6 +17,8 @@ export const metadata = {
     "acrylic name badges Dubai",
     "magnetic name badges Dubai",
     "staff name badges Dubai",
+    "name badge Dubai",
+    "event badges Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/name-badge-printing-dubai",
