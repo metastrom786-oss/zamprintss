@@ -12,8 +12,8 @@ const slides = [
   {
     image: "",
     label: "",
-    heading: "Printing Solutions That",
-    highlight: "Speak Your Brand",
+    heading: "Printing Services",
+    highlight: "in Dubai",
     subtitle: "",
     description:
       "At Zamprint, we specialize in making your ideas a reality with premium printing services in Dubai. From customized business cards and promotional products to personalized stationery, we help businesses stand out with high-quality prints that leave a lasting impression. Whether you're looking for a simple design or something unique.",

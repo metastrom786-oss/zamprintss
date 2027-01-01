@@ -28,6 +28,8 @@ const menus = [
   {
     name: "Indoor & Outdoor",
     categories: [
+      { name: "Name Plates", href: "/name-plate-dubai" },
+      { name: "3D Signage", href: "/3d-signage-dubai" },
       { name: "Door Name plate", href: "/door-name-plate-printing-dubai" },
       { name: "Desk Name plate", href: "/desk-name-plate-printing-dubai" },
       { name: "Walls Name plate", href: "/wall-name-plate-printing-dubai" },
@@ -37,6 +39,7 @@ const menus = [
   {
     name: "Flags",
     categories: [
+      { name: "Flag Printing", href: "/flag-printing-dubai" },
       { name: "Sail Flags", href: "/sail-flag-printing-dubai" },
       { name: "Tear drop Flags", href: "/tear-drop-flag-printing-dubai" },
       { name: "L shap Flags", href: "/l-shape-flag-printing-dubai" },
@@ -48,6 +51,7 @@ const menus = [
   {
     name: "Corporate Gift",
     categories: [
+      { name: "Corporate Gifts", href: "/corporate-gifts-dubai" },
       { name: "Custom Mugs", href: "/custom-mug-printing-dubai" },
       { name: "Water Bottles", href: "/water-bottle-printing-dubai" },
       { name: "Pens", href: "/pen-printing-dubai" },
@@ -63,6 +67,8 @@ const menus = [
   {
     name: "Sticker & Label",
     categories: [
+      { name: "Sticker Printing", href: "/sticker-printing-dubai" },
+      { name: "Frosted Glass Stickers", href: "/frosted-glass-sticker-dubai" },
       { name: "PvC Stickers", href: "/pvc-sticker-printing-dubai" },
       { name: "Vinyl Stickers", href: "/vinyl-sticker-printing-dubai" },
       { name: "Die Cut Stickers", href: "/die-cut-sticker-printing-dubai" },
