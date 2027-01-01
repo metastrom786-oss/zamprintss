@@ -17,6 +17,7 @@ export const metadata = {
     "rollup standee Dubai",
     "banner printing Dubai",
     "exhibition banners Dubai",
+    "roll up printing Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/roll-up-banner-printing-dubai",
