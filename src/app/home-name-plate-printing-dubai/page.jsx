@@ -16,6 +16,8 @@ export const metadata = {
     "metal home name plates Dubai",
     "custom home name plates Dubai",
     "house name plates Dubai",
+    "house name plate design",
+    "name plate for home",
   ],
   alternates: {
     canonical: "https://zamprint.net/home-name-plate-printing-dubai",
