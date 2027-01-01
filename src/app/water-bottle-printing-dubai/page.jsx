@@ -17,6 +17,7 @@ export const metadata = {
     "printed bottles Dubai",
     "promotional bottles Dubai",
     "stainless steel bottles Dubai",
+    "customized water bottles UAE",
   ],
   alternates: {
     canonical: "https://zamprint.net/water-bottle-printing-dubai",
