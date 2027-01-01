@@ -21,6 +21,8 @@ export const metadata = {
     "Round Neck T-Shirt DTF printing Dubai",
     "Round Neck T-Shirt with Embroidery",
     "Polo T-Shirt with Embroidery printing Dubai",
+    "customize t shirt Dubai",
+    "t shirt print Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/t-shirt-printing-dubai",
