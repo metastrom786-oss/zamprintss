@@ -126,9 +126,9 @@ export default function CustomStampsPage() {
                 CUSTOM STAMPS MAKING IN DUBAI
               </span>
 
-              <h1 className="mt-6 whitespace-nowrap text-[clamp(1.55rem,4.6vw,3.4rem)] font-extrabold leading-tight">
-                Custom Stamps{" "}
-                <span className="text-[#08B9ED]">Making in Dubai</span>
+              <h1 className="mt-6 whitespace-nowrap text-5xl font-extrabold leading-tight md:text-6xl">
+                Custom Stamps
+                <span className="block text-[#08B9ED]">Making in Dubai</span>
               </h1>
 
               <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 md:text-lg">
