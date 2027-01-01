@@ -9,7 +9,7 @@ import paper5 from "@/assets/images/bags/paper5.jpg"
 import custom from "@/assets/images/bags/custom.jpg"
 
 export const metadata = {
-  title: "Name Bag Printing in Dubai | Custom Bags - ZamPrint",
+  title: "Paper Bag Printing in Dubai | Custom Name Bags - ZamPrint",
   description: "Order name bag printing in Dubai from ZamPrint. Choose A3, A4 and A5 custom printed paper name bags for shops, brands and packaging.",
   keywords: [
     "name bag printing Dubai",
@@ -17,12 +17,14 @@ export const metadata = {
     "printed name bags Dubai",
     "paper bag printing Dubai",
     "custom printed bags Dubai",
+    "customized paper bags",
+    "custom bags Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/name-bag-printing-dubai",
   },
   openGraph: {
-    title: "Name Bag Printing in Dubai | Custom Bags - ZamPrint",
+    title: "Paper Bag Printing in Dubai | Custom Name Bags - ZamPrint",
     description: "Order name bag printing in Dubai from ZamPrint. Choose A3, A4 and A5 custom printed paper name bags for shops, brands and packaging.",
     url: "https://zamprint.net/name-bag-printing-dubai",
     siteName: "ZamPrint",
@@ -31,7 +33,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Name Bag Printing in Dubai | Custom Bags - ZamPrint",
+    title: "Paper Bag Printing in Dubai | Custom Name Bags - ZamPrint",
     description: "Order name bag printing in Dubai from ZamPrint. Choose A3, A4 and A5 custom printed paper name bags for shops, brands and packaging.",
   },
   robots: {
