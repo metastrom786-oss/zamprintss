@@ -17,6 +17,7 @@ export const metadata = {
     "metal office name plates Dubai",
     "custom office name plates Dubai",
     "office name plates Dubai",
+    "acrylic name board Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/office-name-plate-printing-dubai",
