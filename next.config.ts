@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [
+      {
+        source: "/stamp-printing-dubai",
+        destination: "/stamps-making-dubai",
+        permanent: true,
+      },
+    ];
+  },
   reactCompiler: true,
   turbopack: {
     rules: {
