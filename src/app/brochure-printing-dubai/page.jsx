@@ -19,6 +19,7 @@ export const metadata = {
     "business brochure printing Dubai",
     "promotional brochure printing Dubai",
     "Tri-Fold Brochures printing Dubai",
+    "brochure printing in Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/brochure-printing-dubai",
