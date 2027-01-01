@@ -18,6 +18,9 @@ export const metadata = {
     "premium business cards Dubai",
     "business card printing services Dubai",
     "cheap business card printing Dubai",
+    "visiting card printing Dubai",
+    "visiting card printing",
+    "business cards printing Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/business-card-printing-dubai",
