@@ -9,24 +9,27 @@ import company from "@/assets/images/stamp/company.jpg";
 import custom from "@/assets/images/stamp/custom.jpg";
 
 export const metadata = {
-  title: "Stamp Printing in Dubai | Custom Stamps - ZamPrint",
-  description: "Order custom stamp printing in Dubai from ZamPrint. Get personalized business stamps, company stamps and office stamps for your daily business needs.",
+  title: "Custom Stamps in Dubai | Company & Rubber Stamps - ZamPrint",
+  description: "Get custom stamps made in Dubai by ZamPrint: company stamps, rubber stamps, self-inking stamps and office stamps with your logo and business details.",
   keywords: [
-    "stamp printing Dubai",
-    "custom stamp printing Dubai",
+    "custom stamps Dubai",
+    "custom stamps in Dubai",
     "company stamp Dubai",
-    "business stamp Dubai",
-    "rubber stamp printing Dubai",
+    "company stamp making in Dubai",
+    "stamp making Dubai",
+    "make stamp Dubai",
+    "rubber stamp Dubai",
     "self-inking stamps Dubai",
-    "office stamp printing Dubai",
+    "business stamp Dubai",
+    "office stamps Dubai",
     "personalized stamps Dubai",
   ],
   alternates: {
     canonical: "https://zamprint.net/stamp-printing-dubai",
   },
   openGraph: {
-    title: "Stamp Printing in Dubai | Custom Stamps - ZamPrint",
-    description: "Order custom stamp printing in Dubai from ZamPrint. Get personalized business stamps, company stamps and office stamps for your daily business needs.",
+    title: "Custom Stamps in Dubai | Company & Rubber Stamps - ZamPrint",
+    description: "Get custom stamps made in Dubai by ZamPrint: company stamps, rubber stamps, self-inking stamps and office stamps with your logo and business details.",
     url: "https://zamprint.net/stamp-printing-dubai",
     siteName: "ZamPrint",
     locale: "en_AE",
@@ -34,8 +37,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Stamp Printing in Dubai | Custom Stamps - ZamPrint",
-    description: "Order custom stamp printing in Dubai from ZamPrint. Get personalized business stamps, company stamps and office stamps for your daily business needs.",
+    title: "Custom Stamps in Dubai | Company & Rubber Stamps - ZamPrint",
+    description: "Get custom stamps made in Dubai by ZamPrint: company stamps, rubber stamps, self-inking stamps and office stamps with your logo and business details.",
   },
   robots: {
     index: true,
@@ -76,7 +79,7 @@ const benefits = [
   "Suitable for offices and businesses",
   "Different stamp styles and options",
   "Ideal for company documents and branding",
-  "Professional printing support",
+  "Professional design support",
 ];
 
 const faqs = [
@@ -102,7 +105,7 @@ const faqs = [
   },
 ];
 
-export default function StampPrintingPage() {
+export default function CustomStampsPage() {
   return (
     <>
       <Header />
@@ -118,26 +121,26 @@ export default function StampPrintingPage() {
           <div className="relative mx-auto grid max-w-7xl items-center gap-14 md:grid-cols-2">
             <div>
               <span className="inline-block rounded-full border border-[#08B9ED]/40 bg-[#0875E8]/20 px-5 py-2 text-sm font-bold tracking-wider text-[#08B9ED]">
-                PROFESSIONAL PRINTING SOLUTIONS
+                CUSTOM STAMPS MADE IN DUBAI
               </span>
 
               <h1 className="mt-6 text-4xl font-extrabold leading-tight md:text-6xl">
-                Stamp Printing
+                Custom Stamps
                 <span className="block text-[#08B9ED]">
                   in Dubai
                 </span>
               </h1>
 
               <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 md:text-lg">
-                Make your business documentation more professional
-                with custom stamp printing by ZamPrint. We offer
-                different stamp solutions for offices, companies
-                and everyday business requirements.
+                Get custom stamps made in Dubai by ZamPrint for
+                your company, office and everyday business
+                documents. Choose self-inking, rubber or company
+                logo stamps with your own text and design.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">
                 <a
-                  href="https://wa.me/971551837995?text=Hello%20ZamPrint%2C%20I%20am%20interested%20in%20stamp%20printing."
+                  href="https://wa.me/971551837995?text=Hello%20ZamPrint%2C%20I%20want%20to%20get%20a%20custom%20stamp%20made."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="rounded-lg bg-[#0875E8] px-7 py-4 font-bold text-white shadow-lg transition hover:bg-[#08B9ED]"
@@ -181,7 +184,7 @@ export default function StampPrintingPage() {
                 </div>
 
                 <div className="mt-5 flex items-center justify-between text-sm text-slate-300">
-                  <span>Custom Stamp Printing</span>
+                  <span>Custom Stamps Made in Dubai</span>
                   <span className="font-bold text-[#08B9ED]">ZAMPRINT</span>
                 </div>
               </div>
@@ -197,17 +200,18 @@ export default function StampPrintingPage() {
             </span>
 
             <h2 className="mt-4 text-3xl font-extrabold leading-tight text-[#071B3A] md:text-5xl">
-              Professional Stamp Printing Services in Dubai
+              Company Stamp Making in Dubai
             </h2>
 
             <div className="mx-auto mt-5 h-1.5 w-24 rounded-full bg-[#08B9ED]" />
 
             <p className="mt-7 text-base leading-8 text-slate-600">
-              A professional stamp is an essential tool for many
-              businesses and offices. Whether you need a company
-              stamp, self-inking stamp or a customized design,
-              ZamPrint provides stamp printing solutions to match
-              your requirements.
+              A company stamp is an essential tool for businesses
+              and offices in Dubai, used on invoices, quotations,
+              delivery notes and official documents. Whether you
+              need a company stamp, a self-inking stamp or a
+              rubber stamp with your logo, ZamPrint makes custom
+              stamps to match your requirements.
             </p>
 
             <p className="mt-4 text-base leading-8 text-slate-600">
@@ -230,7 +234,7 @@ export default function StampPrintingPage() {
               </span>
 
               <h2 className="mt-4 text-3xl font-extrabold text-[#071B3A] md:text-5xl">
-                Our Stamp Printing Options
+                Our Custom Stamp Options
               </h2>
 
               <div className="mx-auto mt-5 h-1.5 w-24 rounded-full bg-[#08B9ED]" />
@@ -282,15 +286,15 @@ export default function StampPrintingPage() {
               </span>
 
               <h2 className="mt-4 text-3xl font-extrabold leading-tight text-[#071B3A] md:text-5xl">
-                Why Choose ZamPrint for Stamp Printing?
+                Why Choose ZamPrint for Custom Stamps?
               </h2>
 
               <div className="mt-5 h-1.5 w-24 rounded-full bg-[#08B9ED]" />
 
               <p className="mt-6 leading-8 text-slate-600">
-                We understand that every business needs reliable
-                and professional printing solutions. Our stamp
-                options are designed to help you meet your
+                We understand that every business needs a clear,
+                professional stamp for its documents. Our custom
+                stamp options are designed to help you meet your
                 documentation and branding requirements.
               </p>
             </div>
@@ -368,9 +372,9 @@ export default function StampPrintingPage() {
             </h2>
 
             <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">
-              Get in touch with ZamPrint and share your stamp
-              printing requirements. We are ready to help you
-              find the right solution.
+              Get in touch with ZamPrint, share your company
+              name, logo or text, and we will help you choose
+              the right stamp for your business.
             </p>
 
             <a
