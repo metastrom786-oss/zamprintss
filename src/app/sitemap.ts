@@ -31,7 +31,7 @@ const SERVICE_ROUTES = [
   "receive-voucher-printing-dubai",
   "roll-up-banner-printing-dubai",
   "sail-flag-printing-dubai",
-  "stamp-printing-dubai",
+  "stamps-making-dubai",
   "t-shirt-printing-dubai",
   "table-flag-printing-dubai",
   "tear-drop-flag-printing-dubai",
